@@ -1,9 +1,9 @@
-# Caracterización Experimental de PMSG mediante Mínimos Cuadrados
+# Experimental Characterization of a PMSG Using Least Squares
 
-Este repositorio contiene las bases de datos con los registros obtenidos a partir de pruebas experimentales realizadas a un Generador Síncrono de Imanes Permanentes (PMSG). 
+This repository contains databases with the data obtained from experimental tests conducted on a Permanent Magnet Synchronous Generator (PMSG).
 
-El propósito de estos datos es servir como fundamento para el modelado matemático del generador. Específicamente, sobre estas mediciones se aplicó el método de mínimos cuadrados para desarrollar un polinomio característico que representa el comportamiento del equipo. Dicho modelo predictivo ha sido extrapolado para evaluar la respuesta del generador hasta un punto de operación de 11.3 A.
+The purpose of this data is to serve as the basis for the mathematical modeling of the generator. Specifically, the least squares method was applied to these measurements to develop a characteristic polynomial that represents the behavior of the equipment. This predictive model has been extrapolated to evaluate the generator’s response up to an operating point of 11.3 A.
 
-**Alcance de los datos:**
-* El modelado se basa estrictamente en la evidencia empírica extraída de los ensayos. No se hace uso de parámetros de catálogo ni de fichas técnicas del fabricante.
-* La caracterización se centra en el comportamiento eléctrico y mecánico en las condiciones de prueba; no se están cuantificando los efectos del envejecimiento por cambios de temperatura.
+**Scope of the data:**
+* The modeling is based strictly on empirical evidence extracted from the tests. No catalog parameters or manufacturer’s technical data sheets are used.
+* The characterization focuses on the electrical and mechanical behavior under test conditions; the effects of aging due to temperature changes are not quantified.
